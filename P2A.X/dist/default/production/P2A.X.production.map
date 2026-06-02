@@ -1,0 +1,156 @@
+MPLINK 5.08, LINKER
+Linker Map File - Created Sun Apr 09 17:46:04 2023
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x000004
+                   .cinit    romdata   0x000004    program   0x000002
+                   .org_1       code   0x000008    program   0x000004
+                   .org_2       code   0x000018    program   0x000002
+                   .org_3       code   0x000030    program   0x000010
+                   .org_4       code   0x000040    program   0x000010
+                   .org_5       code   0x000050    program   0x000010
+                   .org_6       code   0x000060    program   0x000444
+.config_300001_BUILD/DEFAULT/PRODUCTION/P2A.O    romdata   0x300001    program   0x000001
+.config_300003_BUILD/DEFAULT/PRODUCTION/P2A.O    romdata   0x300003    program   0x000001
+.config_300005_BUILD/DEFAULT/PRODUCTION/P2A.O    romdata   0x300005    program   0x000001
+.config_300006_BUILD/DEFAULT/PRODUCTION/P2A.O    romdata   0x300006    program   0x000001
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x000005      
+                            0x000008    0x00000b      
+                            0x000018    0x000019      
+                            0x000030    0x0004a3      
+                            0x300001    0x300001      
+                            0x300003    0x300003      
+                            0x300005    0x300006      
+            1156 out of 8472 program addresses used, program memory utilization is 13%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                   ALARMA   0x000174    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+              APAGA_MOTOR   0x00020a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+              APAGA_SERVO   0x0001fc    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                AUTOMATIC   0x0002be    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                       B0   0x0002fc    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                       B2   0x000222    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                    BOT_0   0x0002ec    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                    BOT_1   0x00025c    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                    BOT_2   0x00021a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  CANAL_0   0x000492    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  CANAL_1   0x000480    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+           CANVI_JOYSTICK   0x000162    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                CONFIG_AD   0x0000d6    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+               CONFIG_OSC   0x0000b0    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             COUNT_MINUTO   0x00014a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   CRUISE   0x000328    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   ESPERA   0x0001c4    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  ESPERA1   0x0000e8    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  ESPERA2   0x0000ec    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                 ESPERA_1   0x0001c8    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             ESPERA_BOT_1   0x00026a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+               GENERA_PWM   0x0001a6    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                 HIGH_RSI   0x000108    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                INITPORTS   0x000082    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                INITTIMER   0x0000c4    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+          INIT_INTERRUPTS   0x0000b8    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+               INIT_MOTOR   0x0001ee    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                 INIT_VAR   0x000070    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            JOYSTICK_EJEX   0x00035e    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            JOYSTICK_EJEY   0x0003ba    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+           JOYSTICK_MODES   0x000414    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                     LOOP   0x0003f0    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                     MAIN   0x0003d4    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   MANUAL   0x00031c    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+              MANUAL_MODO   0x0002f8    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+          MIRAR_PWM_MAYOR   0x0001de    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+               MIRAR_TIME   0x000136    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   MODUS0   0x00043e    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   MODUS1   0x000448    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   MODUS3   0x00044e    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  NOREPOS   0x000386    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                 NOU_INIT   0x00045a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  POLLING   0x0003fc    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            PROCESSA_TMR0   0x000110    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            PUNTERO_10SEG   0x000334    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             PUNTERO_7SEG   0x000378    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  REBOTES   0x0000e4    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   RECORD   0x000286    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             RELOAD_TIMER   0x0000ca    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                    REPOS   0x00038e    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             TEST_AD0_1_0   0x000484    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             TEST_AD0_1_1   0x000496    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+              TIMER_RESET   0x0000fa    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            TIME_LESSLESS   0x000192    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            TIME_PLUSPLUS   0x00018a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                 INIT_VAR   0x000070    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                INITPORTS   0x000082    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+               CONFIG_OSC   0x0000b0    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+          INIT_INTERRUPTS   0x0000b8    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                INITTIMER   0x0000c4    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             RELOAD_TIMER   0x0000ca    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                CONFIG_AD   0x0000d6    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  REBOTES   0x0000e4    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  ESPERA1   0x0000e8    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  ESPERA2   0x0000ec    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+              TIMER_RESET   0x0000fa    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                 HIGH_RSI   0x000108    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            PROCESSA_TMR0   0x000110    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+               MIRAR_TIME   0x000136    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             COUNT_MINUTO   0x00014a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+           CANVI_JOYSTICK   0x000162    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   ALARMA   0x000174    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            TIME_PLUSPLUS   0x00018a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            TIME_LESSLESS   0x000192    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+               GENERA_PWM   0x0001a6    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   ESPERA   0x0001c4    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                 ESPERA_1   0x0001c8    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+          MIRAR_PWM_MAYOR   0x0001de    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+               INIT_MOTOR   0x0001ee    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+              APAGA_SERVO   0x0001fc    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+              APAGA_MOTOR   0x00020a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                    BOT_2   0x00021a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                       B2   0x000222    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                    BOT_1   0x00025c    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             ESPERA_BOT_1   0x00026a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   RECORD   0x000286    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                AUTOMATIC   0x0002be    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                    BOT_0   0x0002ec    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+              MANUAL_MODO   0x0002f8    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                       B0   0x0002fc    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   MANUAL   0x00031c    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   CRUISE   0x000328    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            PUNTERO_10SEG   0x000334    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            JOYSTICK_EJEX   0x00035e    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             PUNTERO_7SEG   0x000378    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  NOREPOS   0x000386    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                    REPOS   0x00038e    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+            JOYSTICK_EJEY   0x0003ba    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                     MAIN   0x0003d4    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                     LOOP   0x0003f0    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  POLLING   0x0003fc    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+           JOYSTICK_MODES   0x000414    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   MODUS0   0x00043e    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   MODUS1   0x000448    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                   MODUS3   0x00044e    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                 NOU_INIT   0x00045a    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  CANAL_1   0x000480    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             TEST_AD0_1_0   0x000484    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+                  CANAL_0   0x000492    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+             TEST_AD0_1_1   0x000496    program     static C:\Users\markitus\Desktop\COMPUS\P2A.X\P2A.asm
+
+
